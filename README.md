@@ -1,8 +1,8 @@
-# AI Vision EOD Tracked Robot with DE2, HuskyLens and DYNAMIXEL AX-12A Servos
+# AI Vision EOD Tracked Robot with a RISC-V SoC on DE2, HuskyLens and DYNAMIXEL AX-12A Servos
 
 A tracked robot that finds tagged cans, chooses a side or overhead grasp, and places each can beside its path. A **five-stage RISC-V processor on a Terasic DE2** runs the control loop. The camera supplies tag coordinates, and the robot makes its own steering and grasp decisions.
 
-![Side view of the assembled rover with its folded arm, tracked chassis and electronics deck](docs/rover.jpg)
+![Three-quarter view of the tracked robot with its gripper extended to the left above the blue chassis and black tracks](docs/rover.jpg)
 
 **My role** — I worked across the FPGA design, embedded firmware, mechanical design and system integration. That included fitting the arm and camera to the chassis, linking the processor to the camera and nine servos, and testing the complete pickup cycle.
 

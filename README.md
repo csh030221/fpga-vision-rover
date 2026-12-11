@@ -1,4 +1,4 @@
-# FPGA Vision Rover
+# AI Vision EOD Tracked Robot with DE2, HuskyLens and DYNAMIXEL AX-12A Servos
 
 A tracked robot that finds tagged cans, chooses a side or overhead grasp, and places each can beside its path. A **five-stage RISC-V processor on a Terasic DE2** runs the control loop. The camera supplies tag coordinates, and the robot makes its own steering and grasp decisions.
 
